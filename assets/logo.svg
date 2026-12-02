@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Rounded Blue Academic Badge with ~10% Margin -->
+  <rect x="12" y="12" width="104" height="104" rx="22" fill="#0134AA"/>
+  <!-- Minimalist Slide Frame -->
+  <rect x="28" y="34" width="72" height="52" rx="8" fill="#FFFFFF"/>
+  <!-- Signature Hexagon Motif inside Slide -->
+  <polygon points="41,44 46,47 46,53 41,56 36,53 36,47" fill="#0134AA"/>
+  <!-- Header Title Bar -->
+  <rect x="52" y="47" width="38" height="6" rx="3" fill="#0134AA"/>
+  <!-- Two Clean Content Cards -->
+  <rect x="36" y="61" width="26" height="17" rx="3" fill="#EDF2FC" stroke="#B7CBEF" stroke-width="1.5"/>
+  <rect x="66" y="61" width="26" height="17" rx="3" fill="#EDF2FC" stroke="#B7CBEF" stroke-width="1.5"/>
+  <!-- Deep Navy Takeaway Bar -->
+  <rect x="28" y="92" width="72" height="10" rx="5" fill="#45D1FF"/>
+</svg>

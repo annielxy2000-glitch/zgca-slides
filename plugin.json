@@ -1,0 +1,14 @@
+{
+  "name": "zgca-slides",
+  "displayName": "ZGCA Slides (Blue Academic PPT)",
+  "version": "2.0.0",
+  "homepage": "https://github.com/annielxy2000-glitch/zgca-slides",
+  "repository": "https://github.com/annielxy2000-glitch/zgca-slides",
+  "description": "Default blue academic & executive keynote PPT generator: ships calibrated visual guidelines, flagship LLM/Embodied AI layouts, a ready-to-use python-pptx component kit, and a LibreOffice visual QA pipeline.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "把这段文字做成一页蓝色学院风的高级可视化 PPT",
+    "根据我的大纲规划一套 10 页正式学术汇报 PPT 并生成 .pptx",
+    "帮我把这页旧 PPT 截图按 ZGCA 蓝色标杆风格重构，严格保留原文"
+  ]
+}
